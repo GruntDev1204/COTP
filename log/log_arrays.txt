@@ -4527,3 +4527,447 @@ Short Story 4 - Rebellious Past:
     - random.randint(minValue * scale, maxValue * scale) *78 calls
 =======================================================================================
 
+📊📊📊 Tổng không gian trạng thái của COTP (COTP - Total Combinations and Possibilities):
+Updated Timestamp (latest): 2026-11-29 14:20:50
+=================================================================================================
+🖼️🎨 PROMPTS FOR AI ART MENU:
+    - Indoor Scene Prompt: 128,029,641,187,117,108,202,286,327,927,270,264,332,369,173,784,062,403,873,372,340,324,770,497,802,042,720,754,159,487,063,011,156,138,254,175,895,265,633,894,400,000 [👉 1.2×10^125]
+    - Outdoor Scene Prompt: 8,895,728,412,080,018,011,690,571,496,090,849,386,062,122,367,239,273,261,413,218,752,984,283,676,704,054,441,312,911,669,364,335,995,009,686,378,213,288,574,976,000,000 [👉 8.8×10^126]
+    - Couple Prompt: 118,033,100,005,111,213,055,283,101,657,004,923,889,936,500,155,648,436,681,419,937,532,796,500,396,514,801,090,560,000,000 [👉 1.1×10^92]
+    - Modeling Prompt: 24,719,092,328,713,810,814,154,638,624,401,685,154,932,992,954,162,008,883,200 (Male) + 75,837,402,792,858,699,271,238,488,967,207,357,502,673,330,727,339,225,690,880 (Female)= 100,556,495,121,572,510,085,393,127,591,609,042,657,606,323,681,501,234,574,080 [👉 1.0×10^59]
+🕹️🎮 ANY GAMES RULE CUSTOM:
+    - L4D2 Case: 1,072,951,355,314,582,609,277,815,603,200,000 [👉 1.0×10^33]
+    - appDateTotal: 524,000 [👉 5.2×10^5]
+🎲📖 SHORT STORIES MENU:
+    - Short Story 1 - Curse Breaking Journey: 4,580,893,885,219,324,582,195,729,518,867,355,053,570,035,860,487,737,259,000,852,619,784,984,175,885,122,868,638,774,860,498,619,192,778,708,611,885,649,701,609,417,015,947,109,247,998,207,466,344,070,264,865,691,394,884,637,234,566,449,804,085,020,714,887,539,228,960,596,854,345,758,064,315,915,670,505,232,053,831,887,937,242,801,001,176,720,449,311,278,862,817,441,698,264,554,006,011,857,776,853,873,866,118,654,073,259,456,413,710,628,352,321,315,353,555,880,083,694,353,906,416,753,595,387,347,597,712,297,664,016,952,665,660,047,646,510,581,423,246,194,698,165,438,475,392,213,660,598,867,397,852,247,637,482,606,820,650,014,012,296,063,628,231,208,461,081,300,531,945,354,799,352,075,384,078,030,678,178,467,393,409,820,655,616,000,000,000,000,000,000 [👉 4.5×10^570]
+    - Short Story 2 - Job Interview: 1,103,744,847,569,361,591,188,709,937,872,739,259,785,134,509,183,130,741,978,057,632,678,088,999,378,070,006,169,238,319,569,993,370,469,471,470,371,470,404,257,463,170,167,396,971,942,703,770,465,862,621,771,808,344,898,570,491,802,251,871,634,693,364,179,099,246,144,205,932,293,821,546,361,072,990,461,450,469,621,608,996,655,569,325,708,758,411,870,488,326,334,398,915,165,554,224,076,887,600,849,886,219,820,387,702,461,705,512,940,510,128,682,355,437,437,181,824,080,232,165,302,407,160,472,592,141,897,392,360,672,746,835,162,698,072,415,989,882,063,485,099,063,799,953,145,007,378,347,055,655,829,568,623,674,151,041,029,468,594,860,266,777,833,197,656,158,124,921,374,753,589,901,367,249,679,153,310,610,738,450,554,355,470,227,338,609,995,928,776,218,580,907,616,583,123,588,868,422,267,447,385,598,047,325,761,577,169,223,349,086,126,898,768,383,195,580,461,458,999,214,080,000,000,000,000,000,000,000 [👉 1.1×10^684]
+    - Short Story 3 - Dating: 1,193,508,960,629,351,267,064,493,952,997,353,406,555,311,786,688,637,912,176,144,593,949,330,110,746,029,974,212,205,460,513,146,793,317,579,744,053,590,784,361,179,997,441,972,324,036,535,242,844,940,891,737,957,477,873,588,775,242,764,036,210,965,000,611,379,968,600,570,696,537,012,957,439,220,072,163,959,572,534,635,307,962,196,578,412,867,894,136,501,508,904,432,398,143,500,163,536,238,337,870,285,749,258,278,414,440,620,632,265,311,850,486,595,473,313,331,273,854,559,678,499,930,329,125,770,734,318,189,318,825,879,012,065,125,925,785,212,644,522,974,344,325,497,197,982,040,485,971,163,453,434,784,845,043,043,299,423,252,830,810,504,157,544,541,767,023,951,495,941,665,027,744,226,575,993,944,612,347,525,576,264,447,001,658,553,756,114,792,512,671,711,469,369,400,377,353,024,035,713,356,471,924,059,473,619,215,026,466,231,468,687,152,672,130,605,668,150,907,029,858,454,091,543,862,827,472,527,783,057,681,075,404,800,000,000,000,000,000,000,000,000,000,000 [👉 1.1×10^729]
+    - Short Story 4 - Rebellious Past: 866,093,688,128,024,102,151,079,671,073,791,888,747,175,338,182,552,405,467,748,820,363,417,278,352,823,038,859,386,371,713,079,587,676,647,713,694,192,937,952,356,367,384,965,772,094,532,032,844,641,544,122,644,144,910,224,658,009,540,378,949,414,606,831,240,850,115,971,294,727,792,035,989,967,389,384,108,935,737,430,384,676,743,471,562,171,860,124,146,870,029,961,514,715,497,678,947,757,325,321,078,911,105,088,035,105,590,168,210,062,677,729,013,881,278,115,230,733,676,260,802,001,002,864,194,161,541,209,951,893,135,281,727,269,111,668,512,461,365,547,985,765,814,503,337,006,833,977,410,902,505,060,059,449,608,100,832,338,990,106,234,490,495,570,558,423,272,292,782,603,253,296,179,398,785,658,742,796,558,025,714,744,630,846,055,568,936,987,697,173,329,599,585,925,966,490,694,096,582,106,283,320,935,070,273,909,088,158,736,373,635,342,396,182,114,218,927,079,860,836,892,122,761,265,373,269,851,805,317,607,841,093,114,395,677,333,304,808,918,562,855,604,796,785,638,574,719,690,426,845,744,851,831,724,929,150,221,230,126,907,836,509,349,378,722,638,089,402,292,669,160,444,726,391,922,088,217,911,591,031,156,658,663,325,495,130,844,528,205,116,998,860,542,443,852,905,630,223,164,213,272,194,281,465,248,752,318,175,184,011,040,568,666,577,128,129,470,554,078,564,779,858,814,077,098,395,319,481,893,467,340,595,836,406,693,054,867,973,079,605,853,272,067,668,084,892,161,742,981,430,761,747,603,822,818,480,875,087,198,440,948,984,458,845,821,393,107,694,905,412,386,975,906,012,569,357,095,135,342,335,990,169,600,000,000,000,000,000,000,000,000,000,000,000,000 [👉 8.6×10^1184]
+📜TOTAL : 866,093,688,128,024,102,151,079,671,073,791,888,747,175,338,182,552,405,467,748,820,363,417,278,352,823,038,859,386,371,713,079,587,676,647,713,694,192,937,952,356,367,384,965,772,094,532,032,844,641,544,122,644,144,910,224,658,009,540,378,949,414,606,831,240,850,115,971,294,727,792,035,989,967,389,384,108,935,737,430,384,676,743,471,562,171,860,124,146,870,029,961,514,715,497,678,947,757,325,321,078,911,105,088,035,105,590,168,210,062,677,729,013,881,278,115,230,733,676,260,802,001,002,864,194,161,541,209,951,893,135,281,727,269,111,668,512,461,365,547,985,765,814,503,337,006,833,977,410,902,505,061,252,958,568,730,183,606,054,600,187,487,848,977,113,735,060,085,165,362,998,802,364,536,825,707,361,565,792,023,054,714,327,123,590,864,574,364,428,853,113,338,835,929,577,701,337,703,110,719,597,733,297,179,706,372,113,095,901,108,378,546,279,369,752,651,223,240,269,076,421,295,603,715,467,361,580,588,146,429,677,696,307,276,940,342,630,691,137,769,041,989,812,370,115,756,844,797,727,901,406,638,342,230,128,181,827,696,541,339,904,609,990,392,009,797,273,334,673,883,336,786,284,882,109,912,563,090,507,246,418,153,777,993,528,426,178,416,826,098,714,876,339,945,605,281,726,708,749,901,139,731,990,016,829,732,712,692,325,137,083,980,591,823,648,079,214,722,952,240,275,758,577,204,699,982,927,288,670,995,661,540,556,642,633,040,840,979,143,412,126,204,355,694,259,729,155,088,836,328,916,103,293,633,962,636,227,655,735,023,442,050,766,998,980,282,380,525,997,376,544,466,161,969,005,446,981,747,871,855,687,317,665,309,601,653,377,148,755,556,314,616,268,698,080 [👉 8.6×10^1184]
+=====================================================================================================
+📊📢📢📢 Phân tích chi tiết (Details):
+🖼️🎨 PROMPTS FOR AI ART MENU:
+    - Indoor combinations (digits): 126
+    - Outdoor combinations (digits): 127
+    - Couple Prompt combinations (digits): 93
+    - Modeling Prompt combinations (digits): 59 (Male) + 59 (Female)= 60
+🕹️🎮 ANY GAMES RULE CUSTOM:
+    - L4D2 scenarios (digits): 34
+    - appDate combinations (digits): 6
+🎲📖 SHORT STORIES MENU:
+    - Story 1 - Curse Breaking Journey combinations (digits): 571
+    - Story 2 - Job Interview combinations (digits): 685
+    - Story 3 - Dating combinations (digits): 730
+    - Story 4 - Rebellious Past combinations (digits): 1185
+📜TOTAL combinations (digits): 1185
+
+=== ARRAY SIZES (95 arrays, alphabetical ascending) ===
+Array size - adjAppearanceGirls (./data/dataLove.py): 44
+Array size - adjApperanceBoys (./data/dataLove.py): 45
+Array size - allIcons (./data/dataIcon.py): 911
+Array size - animalsNatureEmojis (./data/dataIcon.py): 157
+Array size - anyActions (./data/dataNPC.py): 181
+Array size - anyObjects (./data/dataNPC.py): 468
+Array size - backgroundModeling (./data/dataModelingPrompt.py): 98
+Array size - backgroundModelingColors (./data/dataModelingPrompt.py): 46
+Array size - backgrounds (./data/dataModelingPrompt.py): 144
+Array size - BoyActions (./data/dataLove.py): 135
+Array size - buildings (./data/dataStory.py): 26
+Array size - businesses (./data/dataStory.py): 17
+Array size - charactersL4D2 (./data/dataL4D2.py): 8
+Array size - clockPeriods (./data/data.py): 5
+Array size - colors (./data/data.py): 181
+Array size - comment (./data/data.py): 11
+Array size - companies (./data/dataStory.py): 262
+Array size - coupleCall (./data/dataLove.py): 40
+Array size - dateEras (./data/data.py): 6
+Array size - emotionPunctuations (./data/dataIcon.py): 10
+Array size - facePeopleEmojis (./data/dataIcon.py): 172
+Array size - fashionHairFemale (./data/dataLove.py): 18
+Array size - fashionHairMale (./data/dataLove.py): 20
+Array size - femaleArmPoses (./data/dataModelingPrompt.py): 11
+Array size - femaleExpressions (./data/dataModelingPrompt.py): 17
+Array size - femaleHair (./data/dataModelingPrompt.py): 18
+Array size - femalePoses (./data/dataModelingPrompt.py): 19
+Array size - femaleShoes (./data/dataModelingPrompt.py): 27
+Array size - foodDrinkEmojis (./data/dataIcon.py): 125
+Array size - GirlActions (./data/dataLove.py): 166
+Array size - gpsLocations (./data/dataStory.py): 10
+Array size - grenadesL4D2 (./data/dataL4D2.py): 3
+Array size - identityRules (./data/dataModelingPrompt.py): 2
+Array size - indoorItemLightningSource (./data/dataIndoor.py): 18
+Array size - indoorItems (./data/dataIndoor.py): 127
+Array size - indoorItemStatus (./data/dataIndoor.py): 8
+Array size - indoorLightVerb (./data/dataIndoor.py): 14
+Array size - indoorLocations (./data/dataIndoor.py): 1057
+Array size - indoorMaterials (./data/dataIndoor.py): 484
+Array size - indoorMetalMaterials (./data/dataIndoor.py): 240
+Array size - indoorNonMetalMaterials (./data/dataIndoor.py): 244
+Array size - indoorObjectItems (./data/dataIndoor.py): 922
+Array size - inDoorPreposition (./data/dataIndoor.py): 62
+Array size - indoorStatus (./data/dataIndoor.py): 169
+Array size - liveNPCActions (./data/dataNPC.py): 93080
+Array size - liveNPCApperances (./data/dataNPC.py): 898
+Array size - liveNPCEmotions (./data/dataNPC.py): 169
+Array size - liveNPCs (./data/dataNPC.py): 1112
+Array size - LoveActions (./data/dataLove.py): 70
+Array size - loveIcons (./data/dataLove.py): 28
+Array size - LowerText (./data/dataStory.py): 26
+Array size - magicTypes (./data/dataStory.py): 57
+Array size - mainActions (./data/dataNPC.py): 228
+Array size - maleArmPoses (./data/dataModelingPrompt.py): 8
+Array size - maleExpressions (./data/dataModelingPrompt.py): 16
+Array size - maleHair (./data/dataModelingPrompt.py): 20
+Array size - malePoses (./data/dataModelingPrompt.py): 19
+Array size - maleShoes (./data/dataModelingPrompt.py): 11
+Array size - mapsL4D2 (./data/dataL4D2.py): 13
+Array size - medicineL4D2 (./data/dataL4D2.py): 2
+Array size - meleeL4D2 (./data/dataL4D2.py): 14
+Array size - modelFramings (./data/dataModelingPrompt.py): 4
+Array size - modelGazes (./data/dataModelingPrompt.py): 5
+Array size - nameNPC (./data/dataNPC.py): 1073
+Array size - NPCjobs (./data/dataNPC.py): 939
+Array size - objectsToolsEmojis (./data/dataIcon.py): 183
+Array size - optionsDateApp (./data/dataLove.py): 5
+Array size - outdoorObjectDensity (./data/dataOutdoor.py): 10
+Array size - outdoorObjects (./data/dataOutdoor.py): 383
+Array size - outDoorPreposition (./data/dataOutdoor.py): 62
+Array size - outDoorSkyObjects (./data/dataOutdoor.py): 59
+Array size - outDoorSkyStrongObjects (./data/dataOutdoor.py): 56
+Array size - outDoorSkyStrongObjectStatus (./data/dataOutdoor.py): 19
+Array size - outDoorStatus (./data/dataOutdoor.py): 138
+Array size - outdoorView (./data/dataOutdoor.py): 1058
+Array size - pickupsL4D2 (./data/dataL4D2.py): 6
+Array size - playerRulesL4D2 (./data/dataL4D2.py): 15
+Array size - proverbs (./data/dataStory.py): 33
+Array size - quantities (./data/data.py): 21
+Array size - shapes (./data/data.py): 484
+Array size - slogan (./data/dataStory.py): 47
+Array size - sourceInfo (./data/dataStory.py): 210
+Array size - sportsEntertainmentEmojis (./data/dataIcon.py): 82
+Array size - status (./data/data.py): 151
+Array size - subActions (./data/dataNPC.py): 29
+Array size - symbolsHeartsEmojis (./data/dataIcon.py): 97
+Array size - times (./data/dataOutdoor.py): 2
+Array size - typeNumber (./data/data.py): 2
+Array size - typeValueNumber (./data/data.py): 2
+Array size - units (./data/data.py): 26
+Array size - UpperText (./data/dataStory.py): 26
+Array size - Vehicle (./data/dataStory.py): 269
+Array size - vehiclesPlacesEmojis (./data/dataIcon.py): 109
+Array size - weaponsL4D2 (./data/dataL4D2.py): 13
+Array size - weatherConditions (./data/dataOutdoor.py): 82
+=== DUPLICATE ITEMS (2 duplicated values) ===
+Duplicate item - modelGazes (./data/dataModelingPrompt.py): 'chin slightly lowered with eyes gazing subtly downward in a relaxed candid expression' (2 occurrences)
+Duplicate item - modelGazes (./data/dataModelingPrompt.py): 'head and eye gaze aligned naturally straight ahead in the exact direction the torso is facing' (2 occurrences)
+=== POSSIBLE MISSING COMMAS (0 issues) ===
+No possible missing commas found.
+=======================================================================================
+COTP Struct Details (mỗi lần tạo output sẽ gọi một generator; mỗi lời gọi random là một lượt rút riêng từ PRNG của Python; các nhánh điều kiện được ghi rõ):
+*n là số lần gọi; random.choices ghi thêm số phần tử được rút.
+RANDOM 🎲🎲🎲:
+  - random.choice(10 lựa chọn) *1, sau đó chạy generator tương ứng bên dưới.
+Indoor Scene Prompt:
+  Arrays:
+    - allIcons *5 calls (21 picks)
+    - status *4 calls
+    - inDoorPreposition *2 calls
+    - indoorLocations *1 calls
+    - indoorStatus *1 calls
+    - indoorMaterials *1 calls
+    - colors *3 calls
+    - quantities *3 calls
+    - indoorItems *1 calls
+    - indoorItemStatus *1 calls
+    - shapes *2 calls
+    - indoorLightVerb *1 calls
+    - indoorItemLightningSource *1 calls
+    - indoorObjectItems *1 calls
+    - liveNPCs *1 calls
+    - liveNPCApperances *1 calls
+    - liveNPCEmotions *1 calls
+    - liveNPCActions *1 calls
+    - emotionPunctuations *1 calls (4 picks)
+    - comment *1 calls
+  Random numbers:
+    - none
+Outdoor Scene Prompt:
+  Arrays:
+    - allIcons *5 calls (21 picks)
+    - status *4 calls
+    - outDoorPreposition *2 calls
+    - outdoorView *1 calls
+    - outDoorStatus *1 calls
+    - weatherConditions *1 calls
+    - times *1 calls
+    - shapes *1 calls [if outDoorTime == 'ban ngày']
+    - outDoorSkyStrongObjectStatus *1 calls [if outDoorTime == 'ban ngày']
+    - colors *1 calls [if outDoorTime == 'ban ngày']
+    - outDoorSkyStrongObjects *1 calls [else outDoorTime == 'ban ngày']
+    - shapes *1 calls [else outDoorTime == 'ban ngày']
+    - outDoorSkyStrongObjectStatus *1 calls [else outDoorTime == 'ban ngày']
+    - colors *1 calls [else outDoorTime == 'ban ngày']
+    - quantities *3 calls
+    - outDoorSkyObjects *1 calls
+    - shapes *2 calls
+    - colors *2 calls
+    - outdoorObjectDensity *1 calls
+    - outdoorObjects *1 calls
+    - liveNPCs *1 calls
+    - liveNPCApperances *1 calls
+    - liveNPCEmotions *1 calls
+    - liveNPCActions *1 calls
+    - emotionPunctuations *1 calls (4 picks)
+    - comment *1 calls
+  Random numbers:
+    - none
+Couple Prompt:
+  Arrays:
+    - BoyActions *1 calls
+    - GirlActions *1 calls
+    - inline choices ((boyActionSelected[2], girlActionSelected[0]), (boyActionSelected[0], girlActionSelected[2]), (boyActionSelected[2], girlActionSelected[2])) *1 calls [if boyActionSelected[1] * girlActionSelected[1] != 0]
+    - loveIcons *3 calls (12 picks)
+    - coupleCall *1 calls
+    - status *2 calls
+    - adjApperanceBoys *1 calls
+    - adjAppearanceGirls *1 calls
+    - fashionHairMale *1 calls
+    - fashionHairFemale *1 calls
+    - LoveActions *1 calls
+    - liveNPCEmotions *1 calls
+  Random numbers:
+    - none
+Modeling Prompt:
+  Arrays:
+    - inline choices ('male', 'female') *1 calls
+    - globals()[f'{gender}Poses'] *1 calls
+    - globals()[f'{gender}ArmPoses'] *1 calls
+    - modelGazes *1 calls
+    - globals()[f'{gender}Expressions'] *1 calls
+    - modelFramings *1 calls
+    - maleShoes/femaleShoes (gender-dependent) *1 calls [if hasShoe]
+    - maleHair/femaleHair (gender-dependent) *1 calls
+  Random numbers:
+    - none
+Random Rule L4D2:
+  Arrays:
+    - mapsL4D2 *1 calls
+    - charactersL4D2 *1 calls
+    - typeValueNumber *10 calls [if includeType]
+    - typeNumber *10 calls [if includeType]
+    - inline choices (True, False) *1 calls
+    - weaponsL4D2 *1 calls [if random.choice((True, False))]
+    - typeValueNumber *1 calls [if random.choice((True, False)) and if includeType]
+    - typeNumber *1 calls [if random.choice((True, False)) and if includeType]
+    - meleeL4D2 *1 calls
+    - grenadesL4D2 *1 calls
+    - pickupsL4D2 *1 calls
+    - medicineL4D2 *1 calls
+    - playerRulesL4D2 *1 calls
+    - inline choices ('escape', 'kill the tank', 'survive') *1 calls
+  Random numbers:
+    - random.randint(minValue * scale, maxValue * scale) *10 calls
+    - random.randint(minValue * scale, maxValue * scale) *1 calls [if random.choice((True, False))]
+App Date Options:
+  Arrays:
+    - companies *1 calls
+    - typeValueNumber *2 calls [if includeType]
+    - typeNumber *2 calls [if includeType]
+    - optionsDateApp *1 calls
+  Random numbers:
+    - random.randint(minValue * scale, maxValue * scale) *2 calls
+Short Story 1 - Curse Breaking Journey:
+  Arrays:
+    - times *1 calls
+    - shapes *1 calls [if outDoorTime == 'ban ngày']
+    - outDoorSkyStrongObjectStatus *1 calls [if outDoorTime == 'ban ngày']
+    - outDoorSkyStrongObjects *1 calls [else outDoorTime == 'ban ngày']
+    - shapes *1 calls [else outDoorTime == 'ban ngày']
+    - outDoorSkyStrongObjectStatus *1 calls [else outDoorTime == 'ban ngày']
+    - allIcons *2 calls (17 picks)
+    - sourceInfo *1 calls
+    - businesses *1 calls
+    - indoorObjectItems *4 calls
+    - outDoorPreposition *3 calls
+    - outdoorView *3 calls
+    - outDoorStatus *1 calls
+    - weatherConditions *1 calls
+    - outdoorObjectDensity *1 calls
+    - quantities *4 calls
+    - outdoorObjects *2 calls
+    - shapes *6 calls
+    - colors *7 calls
+    - indoorMaterials *2 calls
+    - inDoorPreposition *2 calls
+    - indoorItems *1 calls
+    - indoorItemStatus *1 calls
+    - indoorLightVerb *1 calls
+    - indoorItemLightningSource *1 calls
+    - liveNPCs *5 calls
+    - status *2 calls
+    - nameNPC *4 calls
+    - typeValueNumber *26 calls [if includeType]
+    - typeNumber *26 calls [if includeType]
+    - NPCjobs *5 calls
+    - liveNPCApperances *2 calls
+    - liveNPCEmotions *5 calls
+    - liveNPCActions *11 calls
+    - magicTypes *1 calls
+    - dateEras *1 calls
+    - clockPeriods *1 calls
+    - companies *1 calls
+    - indoorLocations *1 calls
+    - gpsLocations *2 calls
+    - outDoorSkyObjects *1 calls
+    - Vehicle *1 calls
+    - indoorStatus *1 calls
+    - slogan *1 calls
+    - proverbs *1 calls
+    - UpperText *1 calls
+    - LowerText *1 calls (5 picks)
+  Random numbers:
+    - random.randint(minValue * scale, maxValue * scale) *26 calls
+Short Story 2 - Job Interview:
+  Arrays:
+    - times *1 calls
+    - shapes *1 calls [if outDoorTime == 'ban ngày']
+    - outDoorSkyStrongObjectStatus *1 calls [if outDoorTime == 'ban ngày']
+    - outDoorSkyStrongObjects *1 calls [else outDoorTime == 'ban ngày']
+    - shapes *1 calls [else outDoorTime == 'ban ngày']
+    - outDoorSkyStrongObjectStatus *1 calls [else outDoorTime == 'ban ngày']
+    - allIcons *4 calls (23 picks)
+    - weatherConditions *1 calls
+    - inDoorPreposition *4 calls
+    - companies *3 calls
+    - status *3 calls
+    - quantities *1 calls
+    - outDoorSkyObjects *1 calls
+    - shapes *2 calls
+    - colors *6 calls
+    - liveNPCActions *15 calls
+    - indoorObjectItems *1 calls
+    - outDoorPreposition *1 calls
+    - typeValueNumber *40 calls [if includeType]
+    - typeNumber *40 calls [if includeType]
+    - dateEras *1 calls
+    - slogan *1 calls
+    - liveNPCs *3 calls
+    - liveNPCApperances *1 calls
+    - liveNPCEmotions *4 calls
+    - nameNPC *3 calls
+    - proverbs *1 calls
+    - indoorLocations *2 calls
+    - indoorStatus *1 calls
+    - NPCjobs *2 calls
+    - sourceInfo *1 calls
+    - outdoorView *3 calls
+    - clockPeriods *2 calls
+    - buildings *1 calls
+    - UpperText *1 calls
+    - LowerText *1 calls (5 picks)
+    - outdoorObjects *1 calls
+    - Vehicle *1 calls
+  Random numbers:
+    - random.randint(minValue * scale, maxValue * scale) *40 calls
+Short Story 3 - Dating:
+  Arrays:
+    - times *1 calls
+    - status *1 calls [if outDoorTime == 'ban ngày']
+    - shapes *1 calls [if outDoorTime == 'ban ngày']
+    - outDoorSkyStrongObjectStatus *1 calls [if outDoorTime == 'ban ngày']
+    - colors *1 calls [if outDoorTime == 'ban ngày']
+    - status *1 calls [else outDoorTime == 'ban ngày']
+    - outDoorSkyStrongObjects *1 calls [else outDoorTime == 'ban ngày']
+    - shapes *1 calls [else outDoorTime == 'ban ngày']
+    - outDoorSkyStrongObjectStatus *1 calls [else outDoorTime == 'ban ngày']
+    - colors *1 calls [else outDoorTime == 'ban ngày']
+    - allIcons *4 calls (23 picks)
+    - typeValueNumber *41 calls [if includeType]
+    - typeNumber *41 calls [if includeType]
+    - dateEras *1 calls
+    - status *9 calls
+    - clockPeriods *3 calls
+    - weatherConditions *1 calls
+    - quantities *1 calls
+    - outDoorSkyObjects *1 calls
+    - shapes *3 calls
+    - colors *10 calls
+    - gpsLocations *2 calls
+    - companies *2 calls
+    - liveNPCActions *15 calls
+    - indoorObjectItems *3 calls
+    - outDoorPreposition *1 calls
+    - outdoorView *2 calls
+    - outDoorStatus *1 calls
+    - inDoorPreposition *2 calls
+    - outdoorObjectDensity *1 calls
+    - outdoorObjects *2 calls
+    - buildings *1 calls
+    - liveNPCs *4 calls
+    - nameNPC *3 calls
+    - liveNPCEmotions *7 calls
+    - Vehicle *1 calls
+    - BoyActions *2 calls
+    - GirlActions *2 calls
+    - LoveActions *1 calls
+    - slogan *2 calls
+    - sourceInfo *2 calls
+    - liveNPCApperances *3 calls
+    - indoorLocations *1 calls
+    - businesses *1 calls
+    - magicTypes *1 calls
+    - indoorMaterials *2 calls
+    - proverbs *2 calls
+    - UpperText *1 calls
+    - LowerText *1 calls (5 picks)
+  Random numbers:
+    - random.randint(minValue * scale, maxValue * scale) *41 calls
+Short Story 4 - Rebellious Past:
+  Arrays:
+    - nameNPC *6 calls
+    - liveNPCActions *23 calls
+    - typeValueNumber *78 calls [if includeType]
+    - typeNumber *78 calls [if includeType]
+    - times *1 calls
+    - status *1 calls [if outDoorTime == 'ban ngày']
+    - shapes *1 calls [if outDoorTime == 'ban ngày']
+    - outDoorSkyStrongObjectStatus *1 calls [if outDoorTime == 'ban ngày']
+    - colors *1 calls [if outDoorTime == 'ban ngày']
+    - status *1 calls [else outDoorTime == 'ban ngày']
+    - outDoorSkyStrongObjects *1 calls [else outDoorTime == 'ban ngày']
+    - shapes *1 calls [else outDoorTime == 'ban ngày']
+    - outDoorSkyStrongObjectStatus *1 calls [else outDoorTime == 'ban ngày']
+    - colors *1 calls [else outDoorTime == 'ban ngày']
+    - allIcons *4 calls (23 picks)
+    - outDoorPreposition *2 calls
+    - outdoorView *3 calls
+    - outDoorStatus *1 calls
+    - weatherConditions *1 calls
+    - quantities *1 calls
+    - outDoorSkyObjects *1 calls
+    - shapes *3 calls
+    - colors *5 calls
+    - status *7 calls
+    - indoorLocations *3 calls
+    - indoorStatus *1 calls
+    - indoorMaterials *1 calls
+    - inDoorPreposition *3 calls
+    - liveNPCs *5 calls
+    - liveNPCEmotions *7 calls
+    - magicTypes *1 calls
+    - companies *2 calls
+    - gpsLocations *2 calls
+    - Vehicle *2 calls
+    - liveNPCApperances *2 calls
+    - indoorObjectItems *2 calls
+    - dateEras *1 calls
+    - clockPeriods *4 calls
+    - UpperText *1 calls
+    - LowerText *1 calls (5 picks)
+    - outdoorObjects *1 calls
+    - GirlActions *1 calls
+    - BoyActions *1 calls
+  Random numbers:
+    - random.randint(minValue * scale, maxValue * scale) *78 calls
+=======================================================================================
+
